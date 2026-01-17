@@ -1,6 +1,6 @@
 # My first repository
 
-Description.
+# Description.
 Done.
 when will i learn code
 i am earger to do so
